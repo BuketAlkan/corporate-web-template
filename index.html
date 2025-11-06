@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kaktüs Yazılım</title>
+  
+  <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta name="description" content="Kaktüs Yazılım — yenilikçi ve kullanıcı dostu çözümler.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <img src="" alt=" Logo" class="logo">
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menüyü aç/kapat">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav id="nav" class="nav" aria-label="Ana menü">
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#blog" >Blog</a>
+        <a href="#iletisim" class="btn btn-primary">Teklif Al</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Yenilikçi ve <span class="accent">kullanıcı dostu</span> yazılım</h1>
+          <p>Modern web ve mobil çözümler geliştiriyoruz. İşletmenizi dijital dünyada bir sonraki seviyeye taşıyalım.</p>
+          <div class="hero-actions">
+            <a href="#hizmetler" class="btn btn-primary">Hizmetleri Gör</a>
+            <a href="#projeler" class="btn btn-ghost">Projeler</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="floating-card">
+            <i class="fas fa-code"></i>
+            <h4>Web Geliştirme</h4>
+          </div>
+          <div class="floating-card">
+            <i class="fas fa-mobile-alt"></i>
+            <h4>Mobil Uygulamalar</h4>
+          </div>
+          <div class="floating-card">
+            <i class="fas fa-paint-brush"></i>
+            <h4>UI/UX Tasarım</h4>
+          </div>
+          <div class="floating-card">
+             <i class="fa fa-shopping-cart" ></i>
+            <h4>E-Ticaret</h4>
+          </div>
+          <div class="floating-card">
+              <i class="fa fa-gamepad"></i>
+            <h4>Unity Oyun Geliştirme</h4>
+          </div>
+           
+      </div>
+    </section>
+
+    <section id="hizmetler" class="section">
+      <div class="container">
+        <h2>Hizmetlerimiz</h2>
+        <div class="grid services"id="services-container">
+          
+          
+
+        </div>
+      </div>
+    </section>
+
+    <section id="projeler" class="section">
+      <div class="container">
+        <h2>Referans Projeler</h2>
+        <div class="projects-carousel"></div>
+      </div>
+    </section>
+
+    <section id="hakkimizda" class="section">
+      <div class="container grid two">
+        <div>
+          <h2>Hakkımızda</h2>
+          <p>Kullanıcı deneyimini merkeze alan, ölçeklenebilir ürünler geliştiriyoruz. Müşterilerimizin ihtiyaçlarına özel çözümler üretiyoruz.</p>
+          <ul class="ticks">
+            <li><i class="fas fa-check-circle"></i> Kullanıcı merkezli tasarım</li>
+            <li><i class="fas fa-check-circle"></i> Performans & güvenlik</li>
+            <li><i class="fas fa-check-circle"></i> Ölçeklenebilir mimari</li>
+            <li><i class="fas fa-check-circle"></i> Modern teknolojiler</li>
+            <li><i class="fas fa-check-circle"></i> Sürekli destek</li>
+          </ul>
+          <a href="#iletisim" class="btn btn-primary" style="margin-top: 20px;">İletişime Geç</a>
+        </div>
+        <div class="about-box">
+          <img src="assets/images/slider-image.png" alt="Hakkımızda Görsel">
+        </div>
+      </div>
+    </section>
+    
+    <section class="references">
+      <div class="container">
+        <h2>Referanslarımız</h2>
+        <div class="references-container" id="references-container">
+          
+        </div>
+      </div>
+    </section>
+    <section id="blog" class="section">
+  <div class="container">
+    <h2 class="section-title">Blog Yazılarımız</h2>
+    <p class="section-subtitle">Güncel teknoloji haberleri ve ipuçları</p>
+    
+    <div id="blog-container" class="projects-carousel blog-carousel"></div>
+  </div>
+</section>
+
+  <section id="iletisim" class="section">
+  <div class="container">
+    <h2>İletişim</h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Bizimle İletişime Geçin</h3>
+    
+        
+        <div class="contact-list">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-details">
+           
+              <a href="mailto:info@kaktusyazilim.com">info@yazilim.com</a>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div class="contact-details">
+          
+              <a href="tel:+905551234567">+90 (555) 123 45 67</a>
+            </div>
+          </div>
+          </div>
+        </div>
+        
+        <div class="social-links">
+          <h4>Bizi Takip Edin</h4>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="map-form-container">
+        <div class="map-container">
+          <iframe src="" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        
+        <div class="form-container">
+          <h3>Projenizi inşa etmek ve iş birlikleri için bizimle hemen iletişime geçin.</h3>
+        
+          <form class="contact-form" onsubmit="return false">
+            <div class="form-group">
+              <label for="name">Ad Soyad</label>
+              <input type="text" id="name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">E-posta</label>
+              <input type="email" id="email" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="subject">İletişim Konunuz</label>
+              <input type="text" id="subject" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Mesaj</label>
+              <textarea id="message" rows="4" required></textarea>
+            </div>
+            
+            <button class="btn btn-primary" type="submit">
+              <i class="fas fa-paper-plane"></i> Gönder
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <img src="" alt="Logo" class="footer-logo">
+        <p>Yenilikçi ve kullanıcı dostu yazılım çözümleri.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Bağlantılar</h4>
+        <nav class="footer-nav">
+          <a href="#hizmetler">Hizmetler</a>
+          <a href="#projeler">Projeler</a>
+          <a href="#hakkimizda">Hakkımızda</a>
+          <a href="#blog">Blog</a>
+          <a href="#iletisim">İletişim</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h4>Hizmetler</h4>
+        <nav class="footer-nav">
+          <a href="#">Web Geliştirme</a>
+          <a href="#">Mobil Uygulamalar</a>
+          <a href="#">Dijital Pazarlama</a>
+          <a href="#">E-Ticaret</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h4>Bülten</h4>
+        <p>Yeniliklerden haberdar olmak için abone olun.</p>
+        <div class="newsletter">
+          <input type="email" placeholder="E-posta adresiniz">
+          <button class="btn btn-primary">Abone Ol</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="copy">© 2025 . Tüm hakları saklıdır.</div>
+      </div>
+    </div>
+  </footer>
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+        // Particles.js konfigürasyonu
+        document.addEventListener('DOMContentLoaded', function() {
+            particlesJS('particles-js', {
+                particles: {
+                    number: {
+                        value: 80,
+                        density: {
+                            enable: true,
+                            value_area: 800
+                        }
+                    },
+                    color: {
+                        value: "#ffffff"
+                    },
+                    shape: {
+                        type: "circle",
+                        stroke: {
+                            width: 0,
+                            color: "#000000"
+                        }
+                    },
+                    opacity: {
+                        value: 0.5,
+                        random: true,
+                        anim: {
+                            enable: true,
+                            speed: 1,
+                            opacity_min: 0.1,
+                            sync: false
+                        }
+                    },
+                    size: {
+                        value: 3,
+                        random: true,
+                        anim: {
+                            enable: true,
+                            speed: 2,
+                            size_min: 0.1,
+                            sync: false
+                        }
+                    },
+                    line_linked: {
+                        enable: true,
+                        distance: 150,
+                        color: "#ffffff",
+                        opacity: 0.4,
+                        width: 1
+                    },
+                    move: {
+                        enable: true,
+                        speed: 1,
+                        direction: "none",
+                        random: true,
+                        straight: false,
+                        out_mode: "out",
+                        bounce: false,
+                        attract: {
+                            enable: false,
+                            rotateX: 600,
+                            rotateY: 1200
+                        }
+                    }
+                },
+                interactivity: {
+                    detect_on: "canvas",
+                    events: {
+                        onhover: {
+                            enable: true,
+                            mode: "grab"
+                        },
+                        onclick: {
+                            enable: true,
+                            mode: "push"
+                        },
+                        resize: true
+                    },
+                    modes: {
+                        grab: {
+                            distance: 140,
+                            line_linked: {
+                                opacity: 1
+                            }
+                        },
+                        push: {
+                            particles_nb: 4
+                        }
+                    }
+                },
+                retina_detect: true
+            });
+        });
+    </script>
+</body>
+</html>
